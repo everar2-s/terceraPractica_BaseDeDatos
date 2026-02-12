@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\apisettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:apisettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\views\\pokemon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:views\\pokemon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\controllers\\pokemoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:controllers\\pokemoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\views\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:views\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\api_basededatos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:api_basededatos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\services\\pokemonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:services\\pokemonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\models\\pokemondetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:models\\pokemondetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|c:\\users\\utss\\source\\repos\\api_basededatos\\models\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8385875-A18C-4B1C-98B1-49A4046A02B7}|API_BaseDeDatos.csproj|solutionrelative:models\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1323641800:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:58:43.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Views\\Pokemon\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pokemon\\Index.cshtml",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Views\\Pokemon\\Index.cshtml",
+              "RelativeToolTip": "Views\\Pokemon\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T16:39:11.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T16:36:54.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Views\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Index.cshtml",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Views\\Index.cshtml",
+              "RelativeToolTip": "Views\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T16:36:27.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiSettings.cs",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\ApiSettings.cs",
+              "RelativeDocumentMoniker": "ApiSettings.cs",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\ApiSettings.cs",
+              "RelativeToolTip": "ApiSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:35:04.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PokemonController.cs",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Controllers\\PokemonController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PokemonController.cs",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Controllers\\PokemonController.cs",
+              "RelativeToolTip": "Controllers\\PokemonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:33:45.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:32:15.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PokemonService.cs",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Services\\PokemonService.cs",
+              "RelativeDocumentMoniker": "Services\\PokemonService.cs",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Services\\PokemonService.cs",
+              "RelativeToolTip": "Services\\PokemonService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCAAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:31:01.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T16:27:43.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "API_BaseDeDatos",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\API_BaseDeDatos.csproj",
+              "RelativeDocumentMoniker": "API_BaseDeDatos.csproj",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\API_BaseDeDatos.csproj",
+              "RelativeToolTip": "API_BaseDeDatos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T16:30:24.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PokemonDetail.cs",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Models\\PokemonDetail.cs",
+              "RelativeDocumentMoniker": "Models\\PokemonDetail.cs",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Models\\PokemonDetail.cs",
+              "RelativeToolTip": "Models\\PokemonDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:29:50.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Pokemon.cs",
+              "DocumentMoniker": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Models\\Pokemon.cs",
+              "RelativeDocumentMoniker": "Models\\Pokemon.cs",
+              "ToolTip": "C:\\Users\\UTSS\\source\\repos\\API_BaseDeDatos\\Models\\Pokemon.cs",
+              "RelativeToolTip": "Models\\Pokemon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:28:40.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 117,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

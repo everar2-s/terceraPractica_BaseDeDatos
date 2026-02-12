@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_BaseDeDatos", "API_BaseDeDatos.csproj", "{B8385875-A18C-4B1C-98B1-49A4046A02B7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B8385875-A18C-4B1C-98B1-49A4046A02B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8385875-A18C-4B1C-98B1-49A4046A02B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8385875-A18C-4B1C-98B1-49A4046A02B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8385875-A18C-4B1C-98B1-49A4046A02B7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {76C9FEF4-E20F-41A7-A87D-1EC6964D3B65}
+	EndGlobalSection
+EndGlobal
